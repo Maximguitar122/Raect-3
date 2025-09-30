@@ -1,0 +1,9 @@
+.App {
+  display: flex;
+  justify-content: center;   /* по центру */
+  align-items: flex-start;   /* рівняє верхні краї */
+  gap: 20px;                 /* відстань між картками */
+  flex-wrap: wrap;           /* перенос на новий ряд при малих екранах */
+  margin: 40px 0;
+}
+

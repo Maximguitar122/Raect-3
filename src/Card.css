@@ -1,0 +1,107 @@
+.Card {
+  width: 280px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin: 20px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  transition: transform 0.3s;
+}
+
+.Card:hover {
+  transform: translateY(-5px);
+}
+
+
+.CardHeader {
+  padding: 15px;
+  color: #fff;
+  text-align: center;
+}
+
+
+.CardPrice {
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 15px 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 6px;
+}
+
+
+.CardDescription {
+  list-style: none;
+  padding: 0 20px;
+  margin: 0 0 20px 0;
+}
+
+.CardDescription li {
+  padding: 8px 0;
+  font-size: 0.95rem;
+}
+
+
+.CardDescription li.available::before {
+  content: "✔ ";
+  color: #28a745;
+  font-weight: bold;
+}
+.CardDescription li.not-available::before {
+  content: "✘ ";
+  color: red;
+  font-weight: bold;
+}
+
+
+.CardFooter {
+  text-align: center;
+  padding: 15px;
+}
+
+.CardFooter button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #fff;
+  transition: 0.3s;
+}
+
+
+.basic .CardHeader {
+  background: #08d135;
+}
+.basic .CardFooter button {
+  background: #28a745;
+}
+
+.standard .CardHeader {
+  background: #007bff;
+}
+.standard .CardFooter button {
+  background: #007bff;
+}
+
+.premium .CardHeader {
+  background: #003366;
+}
+.premium .CardFooter button {
+  background: #003366;
+}
+.CardsContainer {
+  display: flex;
+  justify-content: center;  /* вирівнює по центру */
+  align-items: flex-start;  /* щоб верхній край був на одному рівні */
+  gap: 20px;                /* відстань між картками */
+  flex-wrap: wrap;          /* щоб на маленькому екрані вони переносились вниз */
+  margin: 40px 0;
+}
+
